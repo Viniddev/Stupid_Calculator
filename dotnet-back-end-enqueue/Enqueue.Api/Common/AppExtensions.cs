@@ -1,3 +1,5 @@
+using Enqueue.Domain.Constantes;
+
 namespace Enqueue.Api.Common;
 
 public static class AppExtensions

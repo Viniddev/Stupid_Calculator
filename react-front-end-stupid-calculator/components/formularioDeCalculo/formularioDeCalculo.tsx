@@ -2,6 +2,7 @@
 
 import AvisoDoCalculo from "@/components/avisoDoCalculo/avisoDoCalculo";
 import CampoDeParcela from "@/components/campoDeParcela/campoDeParcela";
+import OperadorDeSoma from "@/components/operadorDeSoma/operadorDeSoma";
 import ResultadoDoCalculo from "@/components/resultadoDoCalculo/resultadoDoCalculo";
 import Button from "@/components/ui/button/button";
 import { TEXTOS } from "@/constants/calculo";
@@ -21,9 +22,7 @@ export default function FormularioDeCalculo() {
           campo={primeiraParcela}
           desabilitado={emAndamento}
         />
-        <span className={estilos.operador} aria-hidden="true">
-          +
-        </span>
+        <OperadorDeSoma />
         <CampoDeParcela
           id="segundaParcela"
           rotulo={TEXTOS.segundaParcela}

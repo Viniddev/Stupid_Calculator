@@ -3,13 +3,17 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Webhook.Api", "Webhook.Api\Webhook.Api.csproj", "{E843F6E2-370F-426F-942E-C6DBC4ABD8D9}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebHook.Api", "WebHook.Api\WebHook.Api.csproj", "{E843F6E2-370F-426F-942E-C6DBC4ABD8D9}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebHook.Application", "WebHook.Application\WebHook.Application.csproj", "{310FD50D-692C-4358-AC1E-201411B90826}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebHook.Domain", "WebHook.Domain\WebHook.Domain.csproj", "{6C38B17F-5981-4C56-BEA9-29BFEBD2B5F8}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebHook.Infrastructure", "WebHook.Infrastructure\WebHook.Infrastructure.csproj", "{CD284246-52D6-4AB1-B83B-AF12CFA10FF7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0AB3BF05-4346-4AA6-1389-037BE0695223}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebHook.Tests", "tests\WebHook.Tests\WebHook.Tests.csproj", "{DC682B66-00D9-4C58-8FFC-07837B344BAD}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -69,8 +73,23 @@ Global
 		{CD284246-52D6-4AB1-B83B-AF12CFA10FF7}.Release|x64.Build.0 = Release|Any CPU
 		{CD284246-52D6-4AB1-B83B-AF12CFA10FF7}.Release|x86.ActiveCfg = Release|Any CPU
 		{CD284246-52D6-4AB1-B83B-AF12CFA10FF7}.Release|x86.Build.0 = Release|Any CPU
+		{DC682B66-00D9-4C58-8FFC-07837B344BAD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC682B66-00D9-4C58-8FFC-07837B344BAD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC682B66-00D9-4C58-8FFC-07837B344BAD}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{DC682B66-00D9-4C58-8FFC-07837B344BAD}.Debug|x64.Build.0 = Debug|Any CPU
+		{DC682B66-00D9-4C58-8FFC-07837B344BAD}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{DC682B66-00D9-4C58-8FFC-07837B344BAD}.Debug|x86.Build.0 = Debug|Any CPU
+		{DC682B66-00D9-4C58-8FFC-07837B344BAD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC682B66-00D9-4C58-8FFC-07837B344BAD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DC682B66-00D9-4C58-8FFC-07837B344BAD}.Release|x64.ActiveCfg = Release|Any CPU
+		{DC682B66-00D9-4C58-8FFC-07837B344BAD}.Release|x64.Build.0 = Release|Any CPU
+		{DC682B66-00D9-4C58-8FFC-07837B344BAD}.Release|x86.ActiveCfg = Release|Any CPU
+		{DC682B66-00D9-4C58-8FFC-07837B344BAD}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{DC682B66-00D9-4C58-8FFC-07837B344BAD} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
 	EndGlobalSection
 EndGlobal

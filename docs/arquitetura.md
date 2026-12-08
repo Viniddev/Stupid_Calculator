@@ -140,6 +140,6 @@ Stupid_Calculator/
    ├─ WebHook.Domain/             # Entities/, Interfaces/, ViewModel/
    ├─ WebHook.Application/        # Mediator/, Contratos/, UseCases/Calculos/<CasoDeUso>/
    ├─ WebHook.Infrastructure/     # Mensageria/, TempoReal/, Armazenamento/
-   ├─ Webhook.Api/                # Common/, Controllers/, Extensions/, Hubs/
+   ├─ WebHook.Api/                # Common/, Controllers/, Extensions/, Hubs/
    └─ tests/WebHook.Tests/
 ```

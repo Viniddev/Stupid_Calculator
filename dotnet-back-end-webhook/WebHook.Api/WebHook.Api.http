@@ -1,0 +1,7 @@
+@WebHook.Api_HostAddress = http://localhost:5279
+
+# O hub do SignalR (/hubs/calculos) entra numa fase seguinte; por enquanto só o Swagger responde em desenvolvimento.
+GET {{WebHook.Api_HostAddress}}/swagger/v1/swagger.json
+Accept: application/json
+
+###

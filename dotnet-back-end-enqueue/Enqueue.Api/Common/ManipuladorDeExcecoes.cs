@@ -1,4 +1,6 @@
 using Enqueue.Application.Mediator;
+using Enqueue.Domain.Constantes;
+using Enqueue.Domain.ViewModel.Response;
 using Microsoft.AspNetCore.Diagnostics;
 
 namespace Enqueue.Api.Common;

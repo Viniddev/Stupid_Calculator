@@ -1,6 +1,6 @@
-import { describe, expect, it, vi } from "vitest";
-import { CALCULO_ID } from "@/Testes/_mocks/calculo";
+import { describe, expect, it } from "vitest";
 import { agendarCalculo } from "@/services/calculoApi";
+import { acompanharCalculo } from "@/services/calculoHub";
 import { servicoDeCalculo } from "@/services/servicoDeCalculo";
 
 describe("servicoDeCalculo", () => {
@@ -8,12 +8,7 @@ describe("servicoDeCalculo", () => {
     expect(servicoDeCalculo.solicitar).toBe(agendarCalculo);
   });
 
-  it("não envia atualizações enquanto não houver hub", () => {
-    const aoAtualizar = vi.fn();
-
-    const cancelar = servicoDeCalculo.acompanhar(CALCULO_ID, aoAtualizar);
-    cancelar();
-
-    expect(aoAtualizar).not.toHaveBeenCalled();
+  it("acompanha o cálculo pelo hub da API de notificação", () => {
+    expect(servicoDeCalculo.acompanhar).toBe(acompanharCalculo);
   });
 });

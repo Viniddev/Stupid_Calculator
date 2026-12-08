@@ -33,7 +33,10 @@ Ao reconectar, o front chama `EntrarNoCalculo` de novo, porque a conexão nova n
 
 | Item | Local |
 |---|---|
-| `CalculoHub` | `Webhook.Api/Hubs/` |
+| `CalculoHub`, `LimiteDeChamadasDoHub` | `WebHook.Api/Hubs/` |
+| Validação do `Origin` do hub | `WebHook.Api/Common/AppExtensions.cs` |
+| `AtualizarHistoricoENotificarHandler` (grava, depois avisa) | `WebHook.Application/UseCases/ProcessarCalculo/` |
+| `calculoHub.ts` | `react-front-end-stupid-calculator/services/` |
 | `INotificadorDeCalculo` | `WebHook.Domain/Interfaces/` |
 | `NotificadorSignalR<THub>` | `WebHook.Infrastructure/TempoReal/` |
 | `ArmazenamentoDeCalculosEmMemoria` | `WebHook.Infrastructure/Armazenamento/` |
@@ -42,6 +45,10 @@ O notificador é genérico sobre o hub para a `Infrastructure` não referenciar 
 
 ## Limites
 
+- Só WebSockets, sem credenciais (`withCredentials: false`); o `Origin` precisa ser o do front, porque o CORS não protege o websocket.
+- Um cálculo por conexão: `EntrarNoCalculo` com o mesmo id reenvia o histórico; com outro id é recusado.
+- Até 10 chamadas por conexão (depois disso a conexão é derrubada) e mensagens de até 1 KB.
+- O histórico é gravado antes de o grupo ser avisado, num handler só, para nenhum status se perder.
 - Histórico em memória, com validade de 10 minutos e no máximo 1.000 cálculos.
 - Reiniciar a API de notificação apaga o histórico.
 - Uma única instância. Escalar exigiria backplane e armazenamento compartilhado.

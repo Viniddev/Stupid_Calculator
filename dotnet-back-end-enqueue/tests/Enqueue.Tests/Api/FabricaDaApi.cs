@@ -1,5 +1,6 @@
 using Enqueue.Api.Common;
 using Enqueue.Application.Interfaces;
+using Enqueue.Domain.ViewModel.Request;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.AspNetCore.TestHost;

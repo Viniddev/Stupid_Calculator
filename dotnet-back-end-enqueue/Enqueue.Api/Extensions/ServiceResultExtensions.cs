@@ -1,4 +1,4 @@
-using Enqueue.Api.Common;
+using Enqueue.Domain.Constantes;
 using Enqueue.Domain.ViewModel.Response;
 using Microsoft.AspNetCore.Mvc;
 

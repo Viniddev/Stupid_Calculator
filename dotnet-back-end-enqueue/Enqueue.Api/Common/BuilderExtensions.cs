@@ -1,5 +1,8 @@
 using Enqueue.Api.Extensions;
 using Enqueue.Application;
+using Enqueue.Domain.Constantes;
+using Enqueue.Domain.ViewModel.Request;
+using Enqueue.Domain.ViewModel.Response;
 using Enqueue.Infrastructure;
 using Microsoft.AspNetCore.Cors.Infrastructure;
 using Microsoft.AspNetCore.RateLimiting;

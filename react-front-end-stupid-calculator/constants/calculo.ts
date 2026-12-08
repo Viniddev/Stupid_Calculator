@@ -3,12 +3,17 @@ import type { SituacaoDaEtapa, StatusDoCalculo } from "@/@types/ICalculo";
 export const MENOR_INTEIRO = -2_147_483_648;
 export const MAIOR_INTEIRO = 2_147_483_647;
 
-export const ATRASO_SIMULADO_EM_MS = 900;
-
 export const URL_DA_API_DE_ENFILEIRAMENTO =
   process.env.NEXT_PUBLIC_URL_API_ENFILEIRAMENTO ?? "http://localhost:5075";
 
 export const ROTA_AGENDAR_CALCULO = "/api/v1/agendar-calculo";
+
+export const URL_DO_HUB_DE_CALCULOS =
+  process.env.NEXT_PUBLIC_URL_HUB_CALCULOS ?? "http://localhost:5279/hubs/calculos";
+
+// Nomes definidos em WebHook.Domain/Constantes/ConstantesDoHub.cs: mudou lá, muda aqui.
+export const METODO_ENTRAR_NO_CALCULO = "EntrarNoCalculo";
+export const EVENTO_STATUS_ATUALIZADO = "StatusAtualizado";
 
 export const ORDEM_DOS_STATUS: Record<StatusDoCalculo, number> = {
   Requested: 0,
@@ -51,6 +56,8 @@ export const TEXTOS = {
   semResultado: "x",
   calcular: "Calcular",
   calculando: "Calculando…",
+  operacaoAtual: "Operação: soma",
+  operacaoPremium: "Mudar a operação é apenas para usuários premium.",
 };
 
 export const MENSAGENS = {
