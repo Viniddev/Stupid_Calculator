@@ -1,6 +1,6 @@
 using Enqueue.Domain.Interfaces;
 
-namespace Enqueue.Application.Mediator;
+namespace Enqueue.Application.Interfaces.Mediator;
 
 public interface INotificationHandler<in TEvento>
     where TEvento : IEventoDeDominio

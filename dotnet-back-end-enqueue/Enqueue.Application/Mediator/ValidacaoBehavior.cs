@@ -1,3 +1,5 @@
+using Enqueue.Application.Interfaces.Mediator;
+
 namespace Enqueue.Application.Mediator;
 
 public class ValidacaoBehavior<TRequest, TResposta>(IEnumerable<IValidator<TRequest>> validadores)

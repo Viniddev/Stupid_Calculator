@@ -1,4 +1,6 @@
-namespace Enqueue.Application.Mediator;
+using Enqueue.Application.Mediator;
+
+namespace Enqueue.Application.Interfaces.Mediator;
 
 public interface IPipelineBehavior<in TRequest, TResposta>
     where TRequest : IRequest<TResposta>

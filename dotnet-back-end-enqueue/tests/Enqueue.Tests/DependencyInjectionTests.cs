@@ -1,5 +1,5 @@
 using Enqueue.Application;
-using Enqueue.Application.Mediator;
+using Enqueue.Application.Interfaces.Mediator;
 using Enqueue.Infrastructure;
 using Microsoft.Extensions.DependencyInjection;
 

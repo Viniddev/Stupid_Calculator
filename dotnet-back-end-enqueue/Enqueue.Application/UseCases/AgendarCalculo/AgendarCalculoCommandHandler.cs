@@ -1,6 +1,6 @@
 using Enqueue.Application.Contratos;
 using Enqueue.Application.Interfaces;
-using Enqueue.Application.Mediator;
+using Enqueue.Application.Interfaces.Mediator;
 using Enqueue.Domain.Entities;
 using Enqueue.Domain.ViewModel.Response;
 

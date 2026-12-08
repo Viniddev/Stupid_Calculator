@@ -1,4 +1,4 @@
-namespace Enqueue.Application.Mediator;
+namespace Enqueue.Application.Interfaces.Mediator;
 
 public interface IRequestHandler<in TRequest, TResposta>
     where TRequest : IRequest<TResposta>

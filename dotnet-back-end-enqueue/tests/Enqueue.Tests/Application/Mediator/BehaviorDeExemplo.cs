@@ -1,3 +1,4 @@
+using Enqueue.Application.Interfaces.Mediator;
 using Enqueue.Application.Mediator;
 
 namespace Enqueue.Tests.Application.Mediator;

@@ -1,4 +1,4 @@
-using Enqueue.Application.Mediator;
+using Enqueue.Application.Interfaces.Mediator;
 using Enqueue.Domain.ViewModel.Response;
 
 namespace Enqueue.Application.UseCases.AgendarCalculo;

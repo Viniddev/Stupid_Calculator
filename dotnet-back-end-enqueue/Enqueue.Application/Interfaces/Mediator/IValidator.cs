@@ -1,4 +1,4 @@
-namespace Enqueue.Application.Mediator;
+namespace Enqueue.Application.Interfaces.Mediator;
 
 public interface IValidator<in TRequest>
 {

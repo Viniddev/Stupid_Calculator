@@ -1,3 +1,4 @@
+using Enqueue.Application.Interfaces.Mediator;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace Enqueue.Application.Mediator;

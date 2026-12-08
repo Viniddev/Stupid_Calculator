@@ -1,5 +1,5 @@
 ﻿using Enqueue.Api.Extensions;
-using Enqueue.Application.Mediator;
+using Enqueue.Application.Interfaces.Mediator;
 using Enqueue.Application.UseCases.AgendarCalculo;
 using Enqueue.Domain.ViewModel.Response;
 using Microsoft.AspNetCore.Authorization;
