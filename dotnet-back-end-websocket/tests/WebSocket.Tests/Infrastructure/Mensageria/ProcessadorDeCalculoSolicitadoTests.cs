@@ -4,13 +4,13 @@ using NSubstitute;
 using NSubstitute.ExceptionExtensions;
 using RabbitMQ.AMQP.Client;
 using System.Text;
-using WebHook.Application.Interfaces.Mediator;
-using WebHook.Application.Mediator;
-using WebHook.Application.UseCases.ProcessarCalculo;
-using WebHook.Domain.Entities;
-using WebHook.Infrastructure.Mensageria;
+using WebSocket.Application.Interfaces.Mediator;
+using WebSocket.Application.Mediator;
+using WebSocket.Application.UseCases.ProcessarCalculo;
+using WebSocket.Domain.Entities;
+using WebSocket.Infrastructure.Mensageria;
 
-namespace WebHook.Tests.Infrastructure.Mensageria;
+namespace WebSocket.Tests.Infrastructure.Mensageria;
 
 public class ProcessadorDeCalculoSolicitadoTests
 {

@@ -1,6 +1,6 @@
-using WebHook.Domain.ViewModel.Response;
+using WebSocket.Domain.ViewModel.Response;
 
-namespace WebHook.Domain.Interfaces;
+namespace WebSocket.Domain.Interfaces;
 
 public interface INotificadorDeCalculo
 {

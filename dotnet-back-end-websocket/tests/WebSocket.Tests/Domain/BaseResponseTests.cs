@@ -1,7 +1,7 @@
-using WebHook.Domain.ViewModel.Response;
+using WebSocket.Domain.ViewModel.Response;
 using System.Text.Json;
 
-namespace WebHook.Tests.Domain;
+namespace WebSocket.Tests.Domain;
 
 public class BaseResponseTests
 {

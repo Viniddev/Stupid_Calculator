@@ -1,8 +1,8 @@
-using WebHook.Application.Interfaces.Mediator;
-using WebHook.Domain.Interfaces;
-using WebHook.Domain.ViewModel.Response;
+using WebSocket.Application.Interfaces.Mediator;
+using WebSocket.Domain.Interfaces;
+using WebSocket.Domain.ViewModel.Response;
 
-namespace WebHook.Application.UseCases.ObterHistoricoDoCalculo;
+namespace WebSocket.Application.UseCases.ObterHistoricoDoCalculo;
 
 public class ObterHistoricoDoCalculoQueryHandler(IArmazenamentoDeCalculos armazenamento)
     : IRequestHandler<ObterHistoricoDoCalculoQuery, IReadOnlyList<StatusDoCalculoResponse>>

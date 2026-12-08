@@ -1,13 +1,13 @@
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection.Extensions;
-using WebHook.Domain.Interfaces;
-using WebHook.Domain.ViewModel.Request;
-using WebHook.Infrastructure.Armazenamento;
-using WebHook.Infrastructure.Interfaces;
-using WebHook.Infrastructure.Mensageria;
+using WebSocket.Domain.Interfaces;
+using WebSocket.Domain.ViewModel.Request;
+using WebSocket.Infrastructure.Armazenamento;
+using WebSocket.Infrastructure.Interfaces;
+using WebSocket.Infrastructure.Mensageria;
 
-namespace WebHook.Infrastructure;
+namespace WebSocket.Infrastructure;
 
 public static class DependencyInjection
 {

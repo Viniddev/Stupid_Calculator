@@ -1,4 +1,4 @@
-namespace WebHook.Domain.Constantes;
+namespace WebSocket.Domain.Constantes;
 
 // Rota, método e evento são usados pelo front (services/calculoHub.ts): mudou aqui, muda lá.
 public static class ConstantesDoHub

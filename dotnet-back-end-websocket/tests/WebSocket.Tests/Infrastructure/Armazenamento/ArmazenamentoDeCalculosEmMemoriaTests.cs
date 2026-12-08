@@ -1,9 +1,9 @@
 using NSubstitute;
-using WebHook.Domain.Entities;
-using WebHook.Domain.ValueObjects;
-using WebHook.Infrastructure.Armazenamento;
+using WebSocket.Domain.Entities;
+using WebSocket.Domain.ValueObjects;
+using WebSocket.Infrastructure.Armazenamento;
 
-namespace WebHook.Tests.Infrastructure.Armazenamento;
+namespace WebSocket.Tests.Infrastructure.Armazenamento;
 
 public class ArmazenamentoDeCalculosEmMemoriaTests
 {

@@ -1,7 +1,7 @@
-using WebHook.Application.Interfaces.Mediator;
-using WebHook.Domain.Entities;
+using WebSocket.Application.Interfaces.Mediator;
+using WebSocket.Domain.Entities;
 
-namespace WebHook.Application.UseCases.ProcessarCalculo;
+namespace WebSocket.Application.UseCases.ProcessarCalculo;
 
 public record ProcessarCalculoCommand(
     Guid? CalculoId,

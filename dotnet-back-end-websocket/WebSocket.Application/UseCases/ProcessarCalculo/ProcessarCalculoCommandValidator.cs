@@ -1,6 +1,6 @@
-using WebHook.Application.Interfaces.Mediator;
+using WebSocket.Application.Interfaces.Mediator;
 
-namespace WebHook.Application.UseCases.ProcessarCalculo;
+namespace WebSocket.Application.UseCases.ProcessarCalculo;
 
 public class ProcessarCalculoCommandValidator : IValidator<ProcessarCalculoCommand>
 {

@@ -1,6 +1,6 @@
-using WebHook.Domain.ValueObjects;
+using WebSocket.Domain.ValueObjects;
 
-namespace WebHook.Domain.ViewModel.Response;
+namespace WebSocket.Domain.ViewModel.Response;
 
 public record StatusDoCalculoResponse(
     Guid CalculoId,

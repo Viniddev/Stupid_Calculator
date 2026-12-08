@@ -33,13 +33,13 @@ Ao reconectar, o front chama `EntrarNoCalculo` de novo, porque a conexão nova n
 
 | Item | Local |
 |---|---|
-| `CalculoHub`, `LimiteDeChamadasDoHub` | `WebHook.Api/Hubs/` |
-| Validação do `Origin` do hub | `WebHook.Api/Common/AppExtensions.cs` |
-| `AtualizarHistoricoENotificarHandler` (grava, depois avisa) | `WebHook.Application/UseCases/ProcessarCalculo/` |
+| `CalculoHub`, `LimiteDeChamadasDoHub` | `WebSocket.Api/Hubs/` |
+| Validação do `Origin` do hub | `WebSocket.Api/Common/AppExtensions.cs` |
+| `AtualizarHistoricoENotificarHandler` (grava, depois avisa) | `WebSocket.Application/UseCases/ProcessarCalculo/` |
 | `calculoHub.ts` | `react-front-end-stupid-calculator/services/` |
-| `INotificadorDeCalculo` | `WebHook.Domain/Interfaces/` |
-| `NotificadorSignalR<THub>` | `WebHook.Infrastructure/TempoReal/` |
-| `ArmazenamentoDeCalculosEmMemoria` | `WebHook.Infrastructure/Armazenamento/` |
+| `INotificadorDeCalculo` | `WebSocket.Domain/Interfaces/` |
+| `NotificadorSignalR<THub>` | `WebSocket.Infrastructure/TempoReal/` |
+| `ArmazenamentoDeCalculosEmMemoria` | `WebSocket.Infrastructure/Armazenamento/` |
 
 O notificador é genérico sobre o hub para a `Infrastructure` não referenciar a `Api`.
 

@@ -1,10 +1,10 @@
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
-using WebHook.Application.Interfaces.Mediator;
-using WebHook.Domain.Entities;
-using WebHook.Domain.ViewModel.Request;
+using WebSocket.Application.Interfaces.Mediator;
+using WebSocket.Domain.Entities;
+using WebSocket.Domain.ViewModel.Request;
 
-namespace WebHook.Application.UseCases.ProcessarCalculo;
+namespace WebSocket.Application.UseCases.ProcessarCalculo;
 
 public class ProcessarCalculoCommandHandler(
     IPublicadorDeEventosDoCalculo publicador,

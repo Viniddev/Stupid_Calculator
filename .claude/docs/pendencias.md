@@ -26,6 +26,5 @@ Lista viva de decisões em aberto e achados de segurança. Mantida pela skill `r
 - Alinhar `docs/arquitetura.md` e a rule `dotnet-api.md` com `UseCases/<CasoDeUso>/` (sem o nível `Calculos/`).
 - A raiz do projeto não é um repositório git; só o front tem `.git`.
 - API de notificação: aplicar a mesma estrutura da de enfileiramento (referências entre projetos, remover template, `Dockerfile` com os quatro `.csproj`, projeto de testes).
-- Padronizar `WebHook.*` e `Webhook.Api` (a diferença de maiúscula quebra caminhos em Linux).
 - Incluir as duas APIs e o front no `docker-compose.yml`.
 - Remover `Monolito_Modular/` quando não servir mais de referência (está no `.gitignore`).

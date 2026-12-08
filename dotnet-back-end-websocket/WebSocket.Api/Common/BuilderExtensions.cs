@@ -1,19 +1,19 @@
-using WebHook.Api.Extensions;
-using WebHook.Api.Hubs;
-using WebHook.Application;
-using WebHook.Domain.Constantes;
-using WebHook.Domain.Interfaces;
-using WebHook.Domain.ViewModel.Request;
-using WebHook.Domain.ViewModel.Response;
-using WebHook.Infrastructure;
-using WebHook.Infrastructure.TempoReal;
+using WebSocket.Api.Extensions;
+using WebSocket.Api.Hubs;
+using WebSocket.Application;
+using WebSocket.Domain.Constantes;
+using WebSocket.Domain.Interfaces;
+using WebSocket.Domain.ViewModel.Request;
+using WebSocket.Domain.ViewModel.Response;
+using WebSocket.Infrastructure;
+using WebSocket.Infrastructure.TempoReal;
 using Microsoft.AspNetCore.Cors.Infrastructure;
 using Microsoft.AspNetCore.RateLimiting;
 using Microsoft.AspNetCore.SignalR;
 using Microsoft.Extensions.Options;
 using System.Threading.RateLimiting;
 
-namespace WebHook.Api.Common;
+namespace WebSocket.Api.Common;
 
 public static class BuilderExtensions
 {

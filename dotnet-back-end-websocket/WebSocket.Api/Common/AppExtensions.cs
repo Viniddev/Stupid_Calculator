@@ -1,10 +1,10 @@
 using Microsoft.AspNetCore.Http.Connections;
 using Microsoft.Extensions.Options;
-using WebHook.Api.Hubs;
-using WebHook.Domain.Constantes;
-using WebHook.Domain.ViewModel.Request;
+using WebSocket.Api.Hubs;
+using WebSocket.Domain.Constantes;
+using WebSocket.Domain.ViewModel.Request;
 
-namespace WebHook.Api.Common;
+namespace WebSocket.Api.Common;
 
 public static class AppExtensions
 {

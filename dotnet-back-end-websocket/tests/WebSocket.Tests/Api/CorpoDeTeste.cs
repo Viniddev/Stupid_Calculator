@@ -1,3 +1,3 @@
-namespace WebHook.Tests.Api;
+namespace WebSocket.Tests.Api;
 
 public record CorpoDeTeste(int Numero);

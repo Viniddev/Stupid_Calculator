@@ -1,8 +1,8 @@
-using WebHook.Application.Interfaces.Mediator;
-using WebHook.Domain.Interfaces;
+using WebSocket.Application.Interfaces.Mediator;
+using WebSocket.Domain.Interfaces;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace WebHook.Application.Mediator;
+namespace WebSocket.Application.Mediator;
 
 public class ExecutorDeEvento<TEvento> : IExecutorDeEvento
     where TEvento : IEventoDeDominio

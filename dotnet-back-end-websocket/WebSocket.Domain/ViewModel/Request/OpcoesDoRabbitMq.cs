@@ -1,4 +1,4 @@
-namespace WebHook.Domain.ViewModel.Request;
+namespace WebSocket.Domain.ViewModel.Request;
 
 // Classe, e não record: o ToString gerado de um record exporia a Senha em logs e exceções.
 public class OpcoesDoRabbitMq

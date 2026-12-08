@@ -27,10 +27,10 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\WebHook.Api\WebHook.Api.csproj" />
-    <ProjectReference Include="..\..\WebHook.Application\WebHook.Application.csproj" />
-    <ProjectReference Include="..\..\WebHook.Domain\WebHook.Domain.csproj" />
-    <ProjectReference Include="..\..\WebHook.Infrastructure\WebHook.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\WebSocket.Api\WebSocket.Api.csproj" />
+    <ProjectReference Include="..\..\WebSocket.Application\WebSocket.Application.csproj" />
+    <ProjectReference Include="..\..\WebSocket.Domain\WebSocket.Domain.csproj" />
+    <ProjectReference Include="..\..\WebSocket.Infrastructure\WebSocket.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>

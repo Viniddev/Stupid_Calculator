@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 
-namespace WebHook.Api.Extensions;
+namespace WebSocket.Api.Extensions;
 
 public static class ApiResult
 {

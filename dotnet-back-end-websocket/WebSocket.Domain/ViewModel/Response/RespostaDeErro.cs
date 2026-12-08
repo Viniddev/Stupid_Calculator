@@ -1,4 +1,4 @@
-namespace WebHook.Domain.ViewModel.Response;
+namespace WebSocket.Domain.ViewModel.Response;
 
 public record RespostaDeErro(string Message)
 {

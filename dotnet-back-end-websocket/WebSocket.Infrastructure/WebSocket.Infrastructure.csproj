@@ -18,7 +18,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\WebHook.Application\WebHook.Application.csproj" />
+    <ProjectReference Include="..\WebSocket.Application\WebSocket.Application.csproj" />
   </ItemGroup>
 
 </Project>

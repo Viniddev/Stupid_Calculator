@@ -18,7 +18,7 @@ O cálculo passa por `Requested` → `Queued` → `Processing` → `Completed` (
 |---|---|---|
 | Front | `react-front-end-stupid-calculator/` | Next.js, React, Redux Toolkit, shadcn com SCSS |
 | API de enfileiramento | `dotnet-back-end-enqueue/` | ASP.NET Core 9 |
-| API de notificação | `dotnet-back-end-webhook/` | ASP.NET Core 9, SignalR |
+| API de notificação | `dotnet-back-end-websocket/` | ASP.NET Core 9, SignalR |
 | Broker | container | RabbitMQ |
 
 ## Estado atual

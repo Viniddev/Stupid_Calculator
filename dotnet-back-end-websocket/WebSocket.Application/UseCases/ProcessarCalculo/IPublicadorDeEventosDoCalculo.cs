@@ -1,6 +1,6 @@
-using WebHook.Domain.Entities;
+using WebSocket.Domain.Entities;
 
-namespace WebHook.Application.UseCases.ProcessarCalculo;
+namespace WebSocket.Application.UseCases.ProcessarCalculo;
 
 public interface IPublicadorDeEventosDoCalculo
 {

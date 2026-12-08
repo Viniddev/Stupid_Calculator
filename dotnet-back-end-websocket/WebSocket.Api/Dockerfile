@@ -12,22 +12,22 @@ EXPOSE 8081
 FROM mcr.microsoft.com/dotnet/sdk:9.0 AS build
 ARG BUILD_CONFIGURATION=Release
 WORKDIR /src
-COPY ["WebHook.Api/WebHook.Api.csproj", "WebHook.Api/"]
-COPY ["WebHook.Application/WebHook.Application.csproj", "WebHook.Application/"]
-COPY ["WebHook.Domain/WebHook.Domain.csproj", "WebHook.Domain/"]
-COPY ["WebHook.Infrastructure/WebHook.Infrastructure.csproj", "WebHook.Infrastructure/"]
-RUN dotnet restore "./WebHook.Api/WebHook.Api.csproj"
+COPY ["WebSocket.Api/WebSocket.Api.csproj", "WebSocket.Api/"]
+COPY ["WebSocket.Application/WebSocket.Application.csproj", "WebSocket.Application/"]
+COPY ["WebSocket.Domain/WebSocket.Domain.csproj", "WebSocket.Domain/"]
+COPY ["WebSocket.Infrastructure/WebSocket.Infrastructure.csproj", "WebSocket.Infrastructure/"]
+RUN dotnet restore "./WebSocket.Api/WebSocket.Api.csproj"
 COPY . .
-WORKDIR "/src/WebHook.Api"
-RUN dotnet build "./WebHook.Api.csproj" -c $BUILD_CONFIGURATION -o /app/build
+WORKDIR "/src/WebSocket.Api"
+RUN dotnet build "./WebSocket.Api.csproj" -c $BUILD_CONFIGURATION -o /app/build
 
 # Esta fase é usada para publicar o projeto de serviço a ser copiado para a fase final
 FROM build AS publish
 ARG BUILD_CONFIGURATION=Release
-RUN dotnet publish "./WebHook.Api.csproj" -c $BUILD_CONFIGURATION -o /app/publish /p:UseAppHost=false
+RUN dotnet publish "./WebSocket.Api.csproj" -c $BUILD_CONFIGURATION -o /app/publish /p:UseAppHost=false
 
 # Esta fase é usada na produção ou quando executada no VS no modo normal (padrão quando não está usando a configuração de Depuração)
 FROM base AS final
 WORKDIR /app
 COPY --from=publish /app/publish .
-ENTRYPOINT ["dotnet", "WebHook.Api.dll"]
+ENTRYPOINT ["dotnet", "WebSocket.Api.dll"]

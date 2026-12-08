@@ -1,3 +1,3 @@
-namespace WebHook.Domain.Interfaces;
+namespace WebSocket.Domain.Interfaces;
 
 public interface IEventoDeDominio;

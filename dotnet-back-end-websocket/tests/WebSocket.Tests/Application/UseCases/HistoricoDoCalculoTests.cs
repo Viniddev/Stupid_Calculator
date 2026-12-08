@@ -1,13 +1,13 @@
 using NSubstitute;
-using WebHook.Application.UseCases.ObterHistoricoDoCalculo;
-using WebHook.Application.UseCases.ProcessarCalculo;
-using WebHook.Domain.Entities;
-using WebHook.Domain.Eventos;
-using WebHook.Domain.Interfaces;
-using WebHook.Domain.ValueObjects;
-using WebHook.Domain.ViewModel.Response;
+using WebSocket.Application.UseCases.ObterHistoricoDoCalculo;
+using WebSocket.Application.UseCases.ProcessarCalculo;
+using WebSocket.Domain.Entities;
+using WebSocket.Domain.Eventos;
+using WebSocket.Domain.Interfaces;
+using WebSocket.Domain.ValueObjects;
+using WebSocket.Domain.ViewModel.Response;
 
-namespace WebHook.Tests.Application.UseCases;
+namespace WebSocket.Tests.Application.UseCases;
 
 public class HistoricoDoCalculoTests
 {

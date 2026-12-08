@@ -1,6 +1,6 @@
 using RabbitMQ.AMQP.Client;
 
-namespace WebHook.Infrastructure.Interfaces;
+namespace WebSocket.Infrastructure.Interfaces;
 
 public interface IProcessadorDeMensagem
 {

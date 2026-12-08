@@ -1,3 +1,3 @@
-namespace WebHook.Application.Interfaces.Mediator;
+namespace WebSocket.Application.Interfaces.Mediator;
 
 public interface IRequest<TResposta>;

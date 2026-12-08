@@ -3,7 +3,7 @@ using System.Net;
 using System.Net.Http.Json;
 using System.Text;
 
-namespace WebHook.Tests.Api;
+namespace WebSocket.Tests.Api;
 
 public class PipelineTests
 {

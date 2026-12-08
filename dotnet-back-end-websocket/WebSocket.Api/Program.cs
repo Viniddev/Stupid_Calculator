@@ -1,4 +1,4 @@
-using WebHook.Api.Common;
+using WebSocket.Api.Common;
 
 var builder = WebApplication.CreateBuilder(args);
 

@@ -1,7 +1,7 @@
-using WebHook.Application.Interfaces.Mediator;
-using WebHook.Domain.Interfaces;
+using WebSocket.Application.Interfaces.Mediator;
+using WebSocket.Domain.Interfaces;
 
-namespace WebHook.Application.Mediator;
+namespace WebSocket.Application.Mediator;
 
 public class Mediador(IServiceProvider provedor) : IMediator
 {

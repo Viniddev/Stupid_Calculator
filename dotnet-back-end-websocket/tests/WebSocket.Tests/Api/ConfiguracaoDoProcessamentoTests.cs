@@ -1,8 +1,8 @@
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Options;
-using WebHook.Domain.ViewModel.Request;
+using WebSocket.Domain.ViewModel.Request;
 
-namespace WebHook.Tests.Api;
+namespace WebSocket.Tests.Api;
 
 public class ConfiguracaoDoProcessamentoTests
 {

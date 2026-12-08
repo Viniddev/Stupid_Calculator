@@ -1,6 +1,6 @@
-using WebHook.Domain.ValueObjects;
+using WebSocket.Domain.ValueObjects;
 
-namespace WebHook.Domain.Interfaces;
+namespace WebSocket.Domain.Interfaces;
 
 public interface IArmazenamentoDeCalculos
 {

@@ -1,6 +1,6 @@
-using WebHook.Domain.ValueObjects;
+using WebSocket.Domain.ValueObjects;
 
-namespace WebHook.Infrastructure.Armazenamento;
+namespace WebSocket.Infrastructure.Armazenamento;
 
 public class EntradaDoHistorico(DateTimeOffset criadoEm)
 {

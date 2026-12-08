@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace WebHook.Domain.ViewModel.Response;
+namespace WebSocket.Domain.ViewModel.Response;
 
 public class BaseResponse<TData>
 {

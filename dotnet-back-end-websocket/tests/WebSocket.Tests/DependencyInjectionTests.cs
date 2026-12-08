@@ -2,17 +2,17 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Options;
-using WebHook.Application;
-using WebHook.Application.Interfaces.Mediator;
-using WebHook.Application.UseCases.ProcessarCalculo;
-using WebHook.Domain.Interfaces;
-using WebHook.Domain.ViewModel.Request;
-using WebHook.Infrastructure;
-using WebHook.Infrastructure.Armazenamento;
-using WebHook.Infrastructure.Interfaces;
-using WebHook.Infrastructure.Mensageria;
+using WebSocket.Application;
+using WebSocket.Application.Interfaces.Mediator;
+using WebSocket.Application.UseCases.ProcessarCalculo;
+using WebSocket.Domain.Interfaces;
+using WebSocket.Domain.ViewModel.Request;
+using WebSocket.Infrastructure;
+using WebSocket.Infrastructure.Armazenamento;
+using WebSocket.Infrastructure.Interfaces;
+using WebSocket.Infrastructure.Mensageria;
 
-namespace WebHook.Tests;
+namespace WebSocket.Tests;
 
 public class DependencyInjectionTests
 {

@@ -1,6 +1,6 @@
 using System.Net;
 
-namespace WebHook.Tests.Api.Hubs;
+namespace WebSocket.Tests.Api.Hubs;
 
 public class OrigemDoHubTests
 {

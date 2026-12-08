@@ -1,10 +1,10 @@
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.SignalR;
-using WebHook.Application.Interfaces.Mediator;
-using WebHook.Application.UseCases.ObterHistoricoDoCalculo;
-using WebHook.Domain.Constantes;
+using WebSocket.Application.Interfaces.Mediator;
+using WebSocket.Application.UseCases.ObterHistoricoDoCalculo;
+using WebSocket.Domain.Constantes;
 
-namespace WebHook.Api.Hubs;
+namespace WebSocket.Api.Hubs;
 
 [AllowAnonymous]
 public class CalculoHub(IMediator mediador) : Hub

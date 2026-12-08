@@ -1,6 +1,6 @@
-using WebHook.Application.Interfaces.Mediator;
-using WebHook.Domain.ViewModel.Response;
+using WebSocket.Application.Interfaces.Mediator;
+using WebSocket.Domain.ViewModel.Response;
 
-namespace WebHook.Application.UseCases.ObterHistoricoDoCalculo;
+namespace WebSocket.Application.UseCases.ObterHistoricoDoCalculo;
 
 public record ObterHistoricoDoCalculoQuery(Guid CalculoId) : IRequest<IReadOnlyList<StatusDoCalculoResponse>>;

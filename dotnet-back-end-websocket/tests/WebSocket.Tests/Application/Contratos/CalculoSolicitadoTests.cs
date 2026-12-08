@@ -1,7 +1,7 @@
 using System.Text.Json;
-using WebHook.Application.Contratos;
+using WebSocket.Application.Contratos;
 
-namespace WebHook.Tests.Application.Contratos;
+namespace WebSocket.Tests.Application.Contratos;
 
 public class CalculoSolicitadoTests
 {

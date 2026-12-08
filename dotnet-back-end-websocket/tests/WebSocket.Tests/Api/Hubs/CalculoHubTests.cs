@@ -1,11 +1,11 @@
 using Microsoft.AspNetCore.SignalR;
 using NSubstitute;
-using WebHook.Api.Hubs;
-using WebHook.Application.Interfaces.Mediator;
-using WebHook.Application.UseCases.ObterHistoricoDoCalculo;
-using WebHook.Domain.ViewModel.Response;
+using WebSocket.Api.Hubs;
+using WebSocket.Application.Interfaces.Mediator;
+using WebSocket.Application.UseCases.ObterHistoricoDoCalculo;
+using WebSocket.Domain.ViewModel.Response;
 
-namespace WebHook.Tests.Api.Hubs;
+namespace WebSocket.Tests.Api.Hubs;
 
 public class CalculoHubTests
 {

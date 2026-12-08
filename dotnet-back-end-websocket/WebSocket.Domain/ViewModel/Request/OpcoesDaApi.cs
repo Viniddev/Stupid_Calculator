@@ -1,4 +1,4 @@
-namespace WebHook.Domain.ViewModel.Request;
+namespace WebSocket.Domain.ViewModel.Request;
 
 public class OpcoesDaApi
 {

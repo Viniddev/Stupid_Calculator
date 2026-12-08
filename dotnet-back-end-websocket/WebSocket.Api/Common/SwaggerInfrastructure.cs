@@ -1,7 +1,7 @@
 using Microsoft.OpenApi.Models;
 using System.Reflection;
 
-namespace WebHook.Api.Common;
+namespace WebSocket.Api.Common;
 
 public static class SwaggerInfrastructure
 {

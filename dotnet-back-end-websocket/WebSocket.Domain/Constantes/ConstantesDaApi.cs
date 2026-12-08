@@ -1,4 +1,4 @@
-namespace WebHook.Domain.Constantes;
+namespace WebSocket.Domain.Constantes;
 
 public static class ConstantesDaApi
 {

@@ -1,8 +1,8 @@
-using WebHook.Domain.Constantes;
-using WebHook.Domain.ViewModel.Response;
+using WebSocket.Domain.Constantes;
+using WebSocket.Domain.ViewModel.Response;
 using Microsoft.AspNetCore.Mvc;
 
-namespace WebHook.Api.Extensions;
+namespace WebSocket.Api.Extensions;
 
 public static class ServiceResultExtensions
 {

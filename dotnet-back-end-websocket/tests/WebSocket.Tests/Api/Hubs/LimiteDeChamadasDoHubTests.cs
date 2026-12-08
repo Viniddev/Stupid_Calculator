@@ -1,9 +1,9 @@
 using Microsoft.AspNetCore.SignalR;
 using NSubstitute;
-using WebHook.Api.Hubs;
-using WebHook.Domain.Constantes;
+using WebSocket.Api.Hubs;
+using WebSocket.Domain.Constantes;
 
-namespace WebHook.Tests.Api.Hubs;
+namespace WebSocket.Tests.Api.Hubs;
 
 public class LimiteDeChamadasDoHubTests
 {

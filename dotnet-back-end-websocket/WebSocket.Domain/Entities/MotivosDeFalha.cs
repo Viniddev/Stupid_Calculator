@@ -1,4 +1,4 @@
-namespace WebHook.Domain.Entities;
+namespace WebSocket.Domain.Entities;
 
 // Os motivos chegam ao front: precisam ser genéricos, sem detalhe interno.
 public static class MotivosDeFalha

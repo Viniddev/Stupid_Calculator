@@ -4,11 +4,11 @@ using Microsoft.AspNetCore.TestHost;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
-using WebHook.Api.Common;
-using WebHook.Domain.ViewModel.Request;
-using WebHook.Infrastructure.Mensageria;
+using WebSocket.Api.Common;
+using WebSocket.Domain.ViewModel.Request;
+using WebSocket.Infrastructure.Mensageria;
 
-namespace WebHook.Tests.Api;
+namespace WebSocket.Tests.Api;
 
 public class FabricaDaApi : WebApplicationFactory<ManipuladorDeExcecoes>
 {

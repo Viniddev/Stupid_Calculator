@@ -1,9 +1,9 @@
-using WebHook.Api.Extensions;
-using WebHook.Application.Mediator;
+using WebSocket.Api.Extensions;
+using WebSocket.Application.Mediator;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
-namespace WebHook.Tests.Api;
+namespace WebSocket.Tests.Api;
 
 [ApiController]
 [Route("teste")]

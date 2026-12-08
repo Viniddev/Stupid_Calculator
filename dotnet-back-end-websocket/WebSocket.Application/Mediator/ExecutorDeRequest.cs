@@ -1,7 +1,7 @@
-using WebHook.Application.Interfaces.Mediator;
+using WebSocket.Application.Interfaces.Mediator;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace WebHook.Application.Mediator;
+namespace WebSocket.Application.Mediator;
 
 public class ExecutorDeRequest<TRequest, TResposta> : IExecutorDeRequest<TResposta>
     where TRequest : IRequest<TResposta>

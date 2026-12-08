@@ -1,7 +1,7 @@
-using WebHook.Domain.Interfaces;
-using WebHook.Domain.ValueObjects;
+using WebSocket.Domain.Interfaces;
+using WebSocket.Domain.ValueObjects;
 
-namespace WebHook.Infrastructure.Armazenamento;
+namespace WebSocket.Infrastructure.Armazenamento;
 
 // Histórico só em memória (docs/tempo-real.md): validade e limite evitam que a API cresça sem controle.
 public class ArmazenamentoDeCalculosEmMemoria(TimeProvider relogio) : IArmazenamentoDeCalculos

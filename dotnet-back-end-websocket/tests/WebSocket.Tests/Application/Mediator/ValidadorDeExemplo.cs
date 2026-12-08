@@ -1,6 +1,6 @@
-using WebHook.Application.Interfaces.Mediator;
+using WebSocket.Application.Interfaces.Mediator;
 
-namespace WebHook.Tests.Application.Mediator;
+namespace WebSocket.Tests.Application.Mediator;
 
 public class ValidadorDeExemplo : IValidator<PedidoDeExemplo>
 {

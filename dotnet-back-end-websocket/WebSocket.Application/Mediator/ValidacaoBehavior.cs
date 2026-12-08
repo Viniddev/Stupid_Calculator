@@ -1,6 +1,6 @@
-using WebHook.Application.Interfaces.Mediator;
+using WebSocket.Application.Interfaces.Mediator;
 
-namespace WebHook.Application.Mediator;
+namespace WebSocket.Application.Mediator;
 
 public class ValidacaoBehavior<TRequest, TResposta>(IEnumerable<IValidator<TRequest>> validadores)
     : IPipelineBehavior<TRequest, TResposta>

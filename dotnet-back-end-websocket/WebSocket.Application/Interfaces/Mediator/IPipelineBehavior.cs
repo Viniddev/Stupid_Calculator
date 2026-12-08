@@ -1,6 +1,6 @@
-using WebHook.Application.Mediator;
+using WebSocket.Application.Mediator;
 
-namespace WebHook.Application.Interfaces.Mediator;
+namespace WebSocket.Application.Interfaces.Mediator;
 
 public interface IPipelineBehavior<in TRequest, TResposta>
     where TRequest : IRequest<TResposta>

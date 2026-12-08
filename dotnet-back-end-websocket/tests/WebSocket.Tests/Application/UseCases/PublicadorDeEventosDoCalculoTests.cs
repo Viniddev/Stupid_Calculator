@@ -1,11 +1,11 @@
 using NSubstitute;
-using WebHook.Application.Interfaces.Mediator;
-using WebHook.Application.UseCases.ProcessarCalculo;
-using WebHook.Domain.Entities;
-using WebHook.Domain.Eventos;
-using WebHook.Domain.Interfaces;
+using WebSocket.Application.Interfaces.Mediator;
+using WebSocket.Application.UseCases.ProcessarCalculo;
+using WebSocket.Domain.Entities;
+using WebSocket.Domain.Eventos;
+using WebSocket.Domain.Interfaces;
 
-namespace WebHook.Tests.Application.UseCases;
+namespace WebSocket.Tests.Application.UseCases;
 
 public class PublicadorDeEventosDoCalculoTests
 {

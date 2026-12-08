@@ -1,8 +1,8 @@
-using WebHook.Application.Interfaces.Mediator;
+using WebSocket.Application.Interfaces.Mediator;
 using Microsoft.Extensions.DependencyInjection;
 using System.Reflection;
 
-namespace WebHook.Application.Mediator;
+namespace WebSocket.Application.Mediator;
 
 public static class RegistroDoMediator
 {

@@ -1,9 +1,9 @@
-using WebHook.Api.Extensions;
-using WebHook.Domain.ViewModel.Response;
+using WebSocket.Api.Extensions;
+using WebSocket.Domain.ViewModel.Response;
 using Microsoft.AspNetCore.Mvc;
 using System.Text.Json;
 
-namespace WebHook.Tests.Api;
+namespace WebSocket.Tests.Api;
 
 public class ResultadosTests
 {

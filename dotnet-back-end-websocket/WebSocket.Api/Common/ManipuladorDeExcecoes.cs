@@ -1,9 +1,9 @@
-using WebHook.Application.Mediator;
-using WebHook.Domain.Constantes;
-using WebHook.Domain.ViewModel.Response;
+using WebSocket.Application.Mediator;
+using WebSocket.Domain.Constantes;
+using WebSocket.Domain.ViewModel.Response;
 using Microsoft.AspNetCore.Diagnostics;
 
-namespace WebHook.Api.Common;
+namespace WebSocket.Api.Common;
 
 public class ManipuladorDeExcecoes : IExceptionHandler
 {

@@ -1,4 +1,4 @@
-namespace WebHook.Domain.Entities;
+namespace WebSocket.Domain.Entities;
 
 public enum StatusDoCalculo
 {

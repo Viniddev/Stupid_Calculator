@@ -1,4 +1,4 @@
-namespace WebHook.Tests.Application.Mediator;
+namespace WebSocket.Tests.Application.Mediator;
 
 public class RegistroDeChamadas
 {

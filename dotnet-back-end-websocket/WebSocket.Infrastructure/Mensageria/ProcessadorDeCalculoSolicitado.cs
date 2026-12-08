@@ -2,13 +2,13 @@ using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
 using RabbitMQ.AMQP.Client;
 using System.Text.Json;
-using WebHook.Application.Contratos;
-using WebHook.Application.Interfaces.Mediator;
-using WebHook.Application.Mediator;
-using WebHook.Application.UseCases.ProcessarCalculo;
-using WebHook.Infrastructure.Interfaces;
+using WebSocket.Application.Contratos;
+using WebSocket.Application.Interfaces.Mediator;
+using WebSocket.Application.Mediator;
+using WebSocket.Application.UseCases.ProcessarCalculo;
+using WebSocket.Infrastructure.Interfaces;
 
-namespace WebHook.Infrastructure.Mensageria;
+namespace WebSocket.Infrastructure.Mensageria;
 
 public class ProcessadorDeCalculoSolicitado(
     IServiceScopeFactory fabricaDeEscopos,

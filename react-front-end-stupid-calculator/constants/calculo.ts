@@ -11,7 +11,7 @@ export const ROTA_AGENDAR_CALCULO = "/api/v1/agendar-calculo";
 export const URL_DO_HUB_DE_CALCULOS =
   process.env.NEXT_PUBLIC_URL_HUB_CALCULOS ?? "http://localhost:5279/hubs/calculos";
 
-// Nomes definidos em WebHook.Domain/Constantes/ConstantesDoHub.cs: mudou lá, muda aqui.
+// Nomes definidos em WebSocket.Domain/Constantes/ConstantesDoHub.cs: mudou lá, muda aqui.
 export const METODO_ENTRAR_NO_CALCULO = "EntrarNoCalculo";
 export const EVENTO_STATUS_ATUALIZADO = "StatusAtualizado";
 

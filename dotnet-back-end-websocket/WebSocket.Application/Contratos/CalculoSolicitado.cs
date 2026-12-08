@@ -1,4 +1,4 @@
-namespace WebHook.Application.Contratos;
+namespace WebSocket.Application.Contratos;
 
 // A API de enfileiramento tem uma cópia deste contrato: mudou lá, muda aqui.
 // Campos anuláveis para que campo ausente na mensagem seja recusado em vez de virar zero.

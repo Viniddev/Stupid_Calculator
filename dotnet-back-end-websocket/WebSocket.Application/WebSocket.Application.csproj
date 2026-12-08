@@ -13,7 +13,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\WebHook.Domain\WebHook.Domain.csproj" />
+    <ProjectReference Include="..\WebSocket.Domain\WebSocket.Domain.csproj" />
   </ItemGroup>
 
 </Project>

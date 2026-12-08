@@ -1,7 +1,7 @@
-using WebHook.Application.Interfaces.Mediator;
-using WebHook.Application.Mediator;
+using WebSocket.Application.Interfaces.Mediator;
+using WebSocket.Application.Mediator;
 
-namespace WebHook.Tests.Application.Mediator;
+namespace WebSocket.Tests.Application.Mediator;
 
 public class BehaviorDeExemplo(string nome, RegistroDeChamadas registro)
     : IPipelineBehavior<PedidoDeExemplo, string>

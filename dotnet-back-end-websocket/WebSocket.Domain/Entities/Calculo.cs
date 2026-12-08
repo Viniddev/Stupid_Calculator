@@ -1,9 +1,9 @@
-using WebHook.Domain.Eventos;
-using WebHook.Domain.Exceptions;
-using WebHook.Domain.Interfaces;
-using WebHook.Domain.ValueObjects;
+using WebSocket.Domain.Eventos;
+using WebSocket.Domain.Exceptions;
+using WebSocket.Domain.Interfaces;
+using WebSocket.Domain.ValueObjects;
 
-namespace WebHook.Domain.Entities;
+namespace WebSocket.Domain.Entities;
 
 public class Calculo
 {

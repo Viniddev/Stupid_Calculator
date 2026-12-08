@@ -33,7 +33,7 @@ Cobertura com `coverlet.msbuild` no projeto de testes:
 
 ```bash
 dotnet test dotnet-back-end-enqueue/tests/Enqueue.Tests /p:CollectCoverage=true /p:Threshold=80 /p:ThresholdType=line%2Cbranch%2Cmethod
-dotnet test dotnet-back-end-webhook/tests/WebHook.Tests /p:CollectCoverage=true /p:Threshold=80 /p:ThresholdType=line%2Cbranch%2Cmethod
+dotnet test dotnet-back-end-websocket/tests/WebSocket.Tests /p:CollectCoverage=true /p:Threshold=80 /p:ThresholdType=line%2Cbranch%2Cmethod
 ```
 
 Exclusões de cobertura, via `/p:Exclude` ou `[ExcludeFromCodeCoverage]`: `Program.cs`, registro de DI e contratos sem lógica.

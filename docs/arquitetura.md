@@ -11,7 +11,7 @@ Somar dois números inteiros. Todo o resto é proposital.
 | Front | `react-front-end-stupid-calculator/` | Dois campos, botão de enviar, resultado e linha do tempo dos estados |
 | API de enfileiramento | `dotnet-back-end-enqueue/` | Valida o pedido, gera o `CalculoId`, publica na fila, responde `202` |
 | RabbitMQ | container | Fila durável entre as duas APIs |
-| API de notificação | `dotnet-back-end-webhook/` | Consome a fila, soma e avisa o front pelo SignalR |
+| API de notificação | `dotnet-back-end-websocket/` | Consome a fila, soma e avisa o front pelo SignalR |
 
 ```
 front ──POST /api/v1/agendar-calculo──► enfileiramento ──► RabbitMQ ──► notificação
@@ -19,7 +19,7 @@ front ──POST /api/v1/agendar-calculo──► enfileiramento ──► Rabbi
   └────────────────────────────── SignalR ─────────────────────────────────┘
 ```
 
-A pasta `webhook` não usa webhooks: o aviso ao front é por SignalR. O nome foi mantido.
+A pasta `websocket` leva o nome do transporte: o aviso ao front é por SignalR sobre WebSocket.
 
 ## Estados
 
@@ -136,10 +136,10 @@ Stupid_Calculator/
 │  ├─ Enqueue.Infrastructure/     # Mensageria/
 │  ├─ Enqueue.Api/                # Common/, Controllers/, Extensions/
 │  └─ tests/Enqueue.Tests/
-└─ dotnet-back-end-webhook/       # API de notificação
-   ├─ WebHook.Domain/             # Entities/, Interfaces/, ViewModel/
-   ├─ WebHook.Application/        # Mediator/, Contratos/, UseCases/Calculos/<CasoDeUso>/
-   ├─ WebHook.Infrastructure/     # Mensageria/, TempoReal/, Armazenamento/
-   ├─ WebHook.Api/                # Common/, Controllers/, Extensions/, Hubs/
-   └─ tests/WebHook.Tests/
+└─ dotnet-back-end-websocket/     # API de notificação
+   ├─ WebSocket.Domain/           # Entities/, Interfaces/, ViewModel/
+   ├─ WebSocket.Application/      # Mediator/, Contratos/, UseCases/Calculos/<CasoDeUso>/
+   ├─ WebSocket.Infrastructure/   # Mensageria/, TempoReal/, Armazenamento/
+   ├─ WebSocket.Api/              # Common/, Controllers/, Extensions/, Hubs/
+   └─ tests/WebSocket.Tests/
 ```

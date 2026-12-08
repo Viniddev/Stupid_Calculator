@@ -1,4 +1,4 @@
-namespace WebHook.Domain.Constantes;
+namespace WebSocket.Domain.Constantes;
 
 // Mensagens de HubException sempre chegam ao client, mesmo com erros detalhados desligados: nada de detalhe interno.
 public static class MensagensDoHub

@@ -1,6 +1,6 @@
-using WebHook.Application.UseCases.ProcessarCalculo;
+using WebSocket.Application.UseCases.ProcessarCalculo;
 
-namespace WebHook.Tests.Application.UseCases;
+namespace WebSocket.Tests.Application.UseCases;
 
 public class ProcessarCalculoCommandValidatorTests
 {

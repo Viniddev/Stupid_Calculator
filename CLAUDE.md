@@ -64,7 +64,7 @@ Stupid_Calculator/
 ├─ docs/                              # arquitetura, mensageria, tempo real, decisões
 ├─ react-front-end-stupid-calculator/ # front
 ├─ dotnet-back-end-enqueue/           # API de enfileiramento (porta 5075)
-└─ dotnet-back-end-webhook/           # API de notificação (porta 5279)
+└─ dotnet-back-end-websocket/         # API de notificação (porta 5279)
 ```
 
 Árvore completa em [`docs/arquitetura.md`](docs/arquitetura.md).
@@ -147,12 +147,12 @@ O projeto de testes da API de notificação **ainda não existe**. O RabbitMQ pr
 # build / run
 docker compose up -d rabbitmq
 dotnet run --project dotnet-back-end-enqueue/Enqueue.Api
-dotnet run --project dotnet-back-end-webhook/Webhook.Api
+dotnet run --project dotnet-back-end-websocket/WebSocket.Api
 npm --prefix react-front-end-stupid-calculator run dev
 
 # testes / lint
 dotnet test dotnet-back-end-enqueue/tests/Enqueue.Tests /p:CollectCoverage=true /p:Threshold=80 /p:ThresholdType=line%2Cbranch%2Cmethod
-dotnet test dotnet-back-end-webhook/tests/WebHook.Tests /p:CollectCoverage=true /p:Threshold=80 /p:ThresholdType=line%2Cbranch%2Cmethod
+dotnet test dotnet-back-end-websocket/tests/WebSocket.Tests /p:CollectCoverage=true /p:Threshold=80 /p:ThresholdType=line%2Cbranch%2Cmethod
 cd react-front-end-stupid-calculator && npx vitest run --coverage
 npm --prefix react-front-end-stupid-calculator run lint
 ```

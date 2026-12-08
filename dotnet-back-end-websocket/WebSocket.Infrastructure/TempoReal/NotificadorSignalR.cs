@@ -1,9 +1,9 @@
 using Microsoft.AspNetCore.SignalR;
-using WebHook.Domain.Constantes;
-using WebHook.Domain.Interfaces;
-using WebHook.Domain.ViewModel.Response;
+using WebSocket.Domain.Constantes;
+using WebSocket.Domain.Interfaces;
+using WebSocket.Domain.ViewModel.Response;
 
-namespace WebHook.Infrastructure.TempoReal;
+namespace WebSocket.Infrastructure.TempoReal;
 
 // Genérico sobre o hub para a Infrastructure não referenciar a Api, onde o hub mora.
 public class NotificadorSignalR<THub>(IHubContext<THub> contextoDoHub) : INotificadorDeCalculo

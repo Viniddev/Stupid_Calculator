@@ -1,10 +1,10 @@
 using Microsoft.AspNetCore.SignalR;
 using NSubstitute;
-using WebHook.Api.Hubs;
-using WebHook.Domain.ViewModel.Response;
-using WebHook.Infrastructure.TempoReal;
+using WebSocket.Api.Hubs;
+using WebSocket.Domain.ViewModel.Response;
+using WebSocket.Infrastructure.TempoReal;
 
-namespace WebHook.Tests.Infrastructure.TempoReal;
+namespace WebSocket.Tests.Infrastructure.TempoReal;
 
 public class NotificadorSignalRTests
 {

@@ -1,6 +1,6 @@
-using WebHook.Infrastructure.Mensageria;
+using WebSocket.Infrastructure.Mensageria;
 
-namespace WebHook.Tests.Infrastructure.Mensageria;
+namespace WebSocket.Tests.Infrastructure.Mensageria;
 
 public class TopologiaDoRabbitMqTests
 {

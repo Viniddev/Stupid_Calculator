@@ -4,10 +4,10 @@ using Microsoft.Extensions.Options;
 using RabbitMQ.AMQP.Client;
 using RabbitMQ.AMQP.Client.Impl;
 using System.Diagnostics.CodeAnalysis;
-using WebHook.Domain.ViewModel.Request;
-using WebHook.Infrastructure.Interfaces;
+using WebSocket.Domain.ViewModel.Request;
+using WebSocket.Infrastructure.Interfaces;
 
-namespace WebHook.Infrastructure.Mensageria;
+namespace WebSocket.Infrastructure.Mensageria;
 
 [ExcludeFromCodeCoverage(Justification = "Só funciona contra o broker real, e teste unitário não usa RabbitMQ.")]
 public sealed class ConsumidorDeCalculoSolicitado(

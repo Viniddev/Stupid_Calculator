@@ -1,6 +1,6 @@
-using WebHook.Domain.Interfaces;
-using WebHook.Domain.ValueObjects;
+using WebSocket.Domain.Interfaces;
+using WebSocket.Domain.ValueObjects;
 
-namespace WebHook.Domain.Eventos;
+namespace WebSocket.Domain.Eventos;
 
 public record StatusDoCalculoAlterado(Guid CalculoId, RegistroDeStatus Registro) : IEventoDeDominio;

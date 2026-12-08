@@ -1,9 +1,9 @@
-using WebHook.Application.Interfaces.Mediator;
-using WebHook.Application.Mediator;
-using WebHook.Domain.Interfaces;
+using WebSocket.Application.Interfaces.Mediator;
+using WebSocket.Application.Mediator;
+using WebSocket.Domain.Interfaces;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace WebHook.Tests.Application.Mediator;
+namespace WebSocket.Tests.Application.Mediator;
 
 public class MediadorTests
 {

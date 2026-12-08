@@ -1,5 +1,5 @@
-using WebHook.Application.Interfaces.Mediator;
+using WebSocket.Application.Interfaces.Mediator;
 
-namespace WebHook.Tests.Application.Mediator;
+namespace WebSocket.Tests.Application.Mediator;
 
 public record PedidoDeExemplo(string Texto) : IRequest<string>;

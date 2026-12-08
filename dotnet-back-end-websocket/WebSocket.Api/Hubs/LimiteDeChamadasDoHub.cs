@@ -1,7 +1,7 @@
 using Microsoft.AspNetCore.SignalR;
-using WebHook.Domain.Constantes;
+using WebSocket.Domain.Constantes;
 
-namespace WebHook.Api.Hubs;
+namespace WebSocket.Api.Hubs;
 
 // O rate limit HTTP só enxerga a abertura da conexão; as chamadas pelo websocket são contadas aqui.
 // Sem concorrência no contador: o SignalR executa uma chamada por vez em cada conexão.

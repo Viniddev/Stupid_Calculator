@@ -1,8 +1,8 @@
 using Microsoft.Extensions.DependencyInjection;
-using WebHook.Application.Mediator;
-using WebHook.Application.UseCases.ProcessarCalculo;
+using WebSocket.Application.Mediator;
+using WebSocket.Application.UseCases.ProcessarCalculo;
 
-namespace WebHook.Application;
+namespace WebSocket.Application;
 
 public static class DependencyInjection
 {

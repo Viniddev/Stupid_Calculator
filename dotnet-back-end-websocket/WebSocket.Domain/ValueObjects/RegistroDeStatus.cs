@@ -1,5 +1,5 @@
-using WebHook.Domain.Entities;
+using WebSocket.Domain.Entities;
 
-namespace WebHook.Domain.ValueObjects;
+namespace WebSocket.Domain.ValueObjects;
 
 public record RegistroDeStatus(StatusDoCalculo Status, DateTimeOffset OcorridoEm, int? Soma, string? Motivo);

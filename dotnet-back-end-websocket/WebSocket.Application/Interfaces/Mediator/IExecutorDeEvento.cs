@@ -1,6 +1,6 @@
-using WebHook.Domain.Interfaces;
+using WebSocket.Domain.Interfaces;
 
-namespace WebHook.Application.Interfaces.Mediator;
+namespace WebSocket.Application.Interfaces.Mediator;
 
 public interface IExecutorDeEvento
 {

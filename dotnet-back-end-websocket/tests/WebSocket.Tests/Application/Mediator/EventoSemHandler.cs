@@ -1,5 +1,5 @@
-using WebHook.Domain.Interfaces;
+using WebSocket.Domain.Interfaces;
 
-namespace WebHook.Tests.Application.Mediator;
+namespace WebSocket.Tests.Application.Mediator;
 
 public record EventoSemHandler : IEventoDeDominio;

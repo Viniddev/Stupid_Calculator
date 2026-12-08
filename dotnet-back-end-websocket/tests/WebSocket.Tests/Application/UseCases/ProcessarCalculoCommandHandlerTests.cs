@@ -1,12 +1,12 @@
 using Microsoft.Extensions.Logging.Abstractions;
 using Microsoft.Extensions.Options;
 using NSubstitute;
-using WebHook.Application.UseCases.ProcessarCalculo;
-using WebHook.Domain.Entities;
-using WebHook.Domain.Eventos;
-using WebHook.Domain.ViewModel.Request;
+using WebSocket.Application.UseCases.ProcessarCalculo;
+using WebSocket.Domain.Entities;
+using WebSocket.Domain.Eventos;
+using WebSocket.Domain.ViewModel.Request;
 
-namespace WebHook.Tests.Application.UseCases;
+namespace WebSocket.Tests.Application.UseCases;
 
 public class ProcessarCalculoCommandHandlerTests
 {

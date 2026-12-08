@@ -1,8 +1,8 @@
-using WebHook.Domain.Entities;
-using WebHook.Domain.Eventos;
-using WebHook.Domain.Exceptions;
+using WebSocket.Domain.Entities;
+using WebSocket.Domain.Eventos;
+using WebSocket.Domain.Exceptions;
 
-namespace WebHook.Tests.Domain;
+namespace WebSocket.Tests.Domain;
 
 public class CalculoTests
 {
