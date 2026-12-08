@@ -67,13 +67,4 @@ public class AgendaCalculoControllerTests
         Assert.Equal(HttpStatusCode.ServiceUnavailable, status);
         Assert.Contains("\"success\":false", corpo);
     }
-
-    [Fact]
-    public async Task Agendar_NaoDeveResponderQueued_EnquantoOPublicadorNaoForImplementado()
-    {
-        var (status, corpo) = await Enviar(null, PedidoValido);
-
-        Assert.Equal(HttpStatusCode.InternalServerError, status);
-        Assert.DoesNotContain("Queued", corpo);
-    }
 }

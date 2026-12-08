@@ -25,12 +25,13 @@ O cálculo passa por `Requested` → `Queued` → `Processing` → `Completed` (
 
 O front já tem a tela completa, com um serviço simulado no lugar das APIs. A API de enfileiramento tem a estrutura e a configuração prontas, mas ainda não o endpoint. A API de notificação continua no esqueleto.
 
-Para subir o RabbitMQ, copie `env.example` para `.env`, preencha e rode `docker compose up -d rabbitmq`.
+Para subir o RabbitMQ e criar os usuários, siga [RabbitMQ local](docs/passo-a-passo/rabbitmq-local.md).
 
 ## Documentação
 
 - [Arquitetura](docs/arquitetura.md)
 - [Mensageria](docs/mensageria.md)
+- [RabbitMQ local](docs/passo-a-passo/rabbitmq-local.md)
 - [Tempo real](docs/tempo-real.md)
 - [Decisões](docs/decisoes/)
 

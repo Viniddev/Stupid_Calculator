@@ -5,6 +5,11 @@ export const MAIOR_INTEIRO = 2_147_483_647;
 
 export const ATRASO_SIMULADO_EM_MS = 900;
 
+export const URL_DA_API_DE_ENFILEIRAMENTO =
+  process.env.NEXT_PUBLIC_URL_API_ENFILEIRAMENTO ?? "http://localhost:5075";
+
+export const ROTA_AGENDAR_CALCULO = "/api/v1/agendar-calculo";
+
 export const ORDEM_DOS_STATUS: Record<StatusDoCalculo, number> = {
   Requested: 0,
   Queued: 1,

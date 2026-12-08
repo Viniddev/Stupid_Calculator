@@ -25,7 +25,7 @@ public static class BuilderExtensions
 
     public static void AddIntegration(this WebApplicationBuilder builder)
     {
-        builder.Services.AddInfrastructure();
+        builder.Services.AddInfrastructure(builder.Configuration);
         builder.Services.AddApplication();
     }
 
