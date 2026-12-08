@@ -1,0 +1,23 @@
+# Segredos
+.env
+.env.*
+secrets/
+*.pfx
+*.keystore
+*service-account*.json
+
+# Preferências locais do Claude
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Build e dependências
+.vs/
+bin/
+obj/
+node_modules/
+.next/
+coverage/
+TestResults/
+
+# projeto usado só como referência de estrutura
+Monolito_Modular/

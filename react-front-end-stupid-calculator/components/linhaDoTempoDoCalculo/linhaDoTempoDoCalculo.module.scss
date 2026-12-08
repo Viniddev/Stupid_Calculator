@@ -1,0 +1,14 @@
+.linha {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (max-width: 40rem) {
+  .linha {
+    flex-direction: column;
+    width: fit-content;
+    margin: 0 auto;
+  }
+}

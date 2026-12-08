@@ -1,0 +1,127 @@
+$circulo: 3rem;
+$folga: 0.75rem;
+
+.etapa {
+  --cor-da-etapa: var(--borda);
+
+  position: relative;
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  text-align: center;
+
+  &:not(:last-child)::before,
+  &:not(:last-child)::after {
+    content: "";
+    position: absolute;
+  }
+
+  &:not(:last-child)::after {
+    top: calc(#{$circulo} / 2 - 1px);
+    left: calc(50% + #{$circulo} / 2 + #{$folga});
+    width: calc(100% - #{$circulo} - #{$folga} * 2);
+    height: 2px;
+    background: var(--cor-da-etapa);
+  }
+
+  &:not(:last-child)::before {
+    top: calc(#{$circulo} / 2 - 0.3rem);
+    left: calc(150% - #{$circulo} / 2 - #{$folga} - 0.6rem);
+    width: 0.6rem;
+    height: 0.6rem;
+    border-top: 2px solid var(--cor-da-etapa);
+    border-right: 2px solid var(--cor-da-etapa);
+    transform: rotate(45deg);
+  }
+}
+
+.circulo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: $circulo;
+  height: $circulo;
+  border: 2px solid var(--cor-da-etapa);
+  border-radius: 50%;
+  color: var(--cor-da-etapa);
+  font-size: 1.25rem;
+}
+
+.rotulo {
+  color: var(--texto-suave);
+  font-size: 0.875rem;
+}
+
+.pendente .circulo {
+  border-style: dashed;
+}
+
+.atual {
+  --cor-da-etapa: var(--destaque);
+
+  .circulo {
+    animation: pulsar 1.2s ease-in-out infinite;
+  }
+
+  .rotulo {
+    color: var(--texto);
+    font-weight: 600;
+  }
+}
+
+.concluida {
+  --cor-da-etapa: var(--sucesso);
+
+  .rotulo {
+    color: var(--texto);
+  }
+}
+
+.falhou {
+  --cor-da-etapa: var(--erro);
+
+  .rotulo {
+    color: var(--erro);
+    font-weight: 600;
+  }
+}
+
+@keyframes pulsar {
+  50% {
+    box-shadow: 0 0 0 0.5rem color-mix(in srgb, var(--destaque) 25%, transparent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .atual .circulo {
+    animation: none;
+  }
+}
+
+@media (max-width: 40rem) {
+  .etapa {
+    flex-direction: row;
+    padding-bottom: 2rem;
+    text-align: left;
+
+    &:last-child {
+      padding-bottom: 0;
+    }
+
+    &:not(:last-child)::after {
+      top: calc(#{$circulo} + 0.25rem);
+      left: calc(#{$circulo} / 2 - 1px);
+      width: 2px;
+      height: 1.5rem;
+    }
+
+    &:not(:last-child)::before {
+      top: calc(#{$circulo} + 1.15rem);
+      left: calc(#{$circulo} / 2 - 0.3rem);
+      transform: rotate(135deg);
+    }
+  }
+}

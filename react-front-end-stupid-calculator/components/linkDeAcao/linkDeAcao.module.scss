@@ -1,0 +1,8 @@
+.link {
+  composes: button from "../ui/button/button.module.scss";
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}

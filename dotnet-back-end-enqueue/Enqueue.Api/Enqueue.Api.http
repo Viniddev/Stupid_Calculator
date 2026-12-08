@@ -1,0 +1,11 @@
+@Enqueue.Api_HostAddress = http://localhost:5075
+
+POST {{Enqueue.Api_HostAddress}}/api/v1/agendar-calculo
+Content-Type: application/json
+
+{
+  "primeiraParcela": 6,
+  "segundaParcela": 3
+}
+
+###

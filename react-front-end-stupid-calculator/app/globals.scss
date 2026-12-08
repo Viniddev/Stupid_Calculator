@@ -1,0 +1,42 @@
+:root {
+  --fundo: #0f1115;
+  --superficie: #222734;
+  --texto: #eceef2;
+  --texto-suave: #c0c7d4;
+  --borda: #7d879c;
+  --primaria: #eceef2;
+  --sobre-primaria: #0f1115;
+  --destaque: #7aa2ff;
+  --sucesso: #4ade80;
+  --erro: #ff7b7b;
+  --raio: 0.625rem;
+  --altura-do-campo: 3.5rem;
+  --altura-do-rotulo: 1.5rem;
+
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.apenasLeitorDeTela {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

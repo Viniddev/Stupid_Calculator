@@ -1,0 +1,15 @@
+.resultado {
+  width: 10rem;
+}
+
+.valor {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--altura-do-campo);
+  padding: 0 0.5rem;
+  border: 1px dashed var(--borda);
+  border-radius: var(--raio);
+  font-size: 1.375rem;
+  font-variant-numeric: tabular-nums;
+}
