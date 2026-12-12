@@ -1,8 +1,7 @@
-$circulo: 3rem;
-$folga: 0.75rem;
-
 .etapa {
   --cor-da-etapa: var(--borda);
+  --circulo: 3rem;
+  --folga: 0.75rem;
 
   position: relative;
   display: flex;
@@ -10,6 +9,7 @@ $folga: 0.75rem;
   flex-direction: column;
   align-items: center;
   gap: 0.75rem;
+  min-width: 0;
   text-align: center;
 
   &:not(:last-child)::before,
@@ -19,16 +19,16 @@ $folga: 0.75rem;
   }
 
   &:not(:last-child)::after {
-    top: calc(#{$circulo} / 2 - 1px);
-    left: calc(50% + #{$circulo} / 2 + #{$folga});
-    width: calc(100% - #{$circulo} - #{$folga} * 2);
+    top: calc(var(--circulo) / 2 - 1px);
+    left: calc(50% + var(--circulo) / 2 + var(--folga));
+    width: calc(100% - var(--circulo) - var(--folga) * 2);
     height: 2px;
     background: var(--cor-da-etapa);
   }
 
   &:not(:last-child)::before {
-    top: calc(#{$circulo} / 2 - 0.3rem);
-    left: calc(150% - #{$circulo} / 2 - #{$folga} - 0.6rem);
+    top: calc(var(--circulo) / 2 - 0.3rem);
+    left: calc(150% - var(--circulo) / 2 - var(--folga) - 0.6rem);
     width: 0.6rem;
     height: 0.6rem;
     border-top: 2px solid var(--cor-da-etapa);
@@ -42,8 +42,8 @@ $folga: 0.75rem;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  width: $circulo;
-  height: $circulo;
+  width: var(--circulo);
+  height: var(--circulo);
   border: 2px solid var(--cor-da-etapa);
   border-radius: 50%;
   color: var(--cor-da-etapa);
@@ -103,25 +103,18 @@ $folga: 0.75rem;
 
 @media (max-width: 40rem) {
   .etapa {
-    flex-direction: row;
-    padding-bottom: 2rem;
-    text-align: left;
+    --circulo: 2.25rem;
+    --folga: 0.25rem;
 
-    &:last-child {
-      padding-bottom: 0;
-    }
+    gap: 0.5rem;
+  }
 
-    &:not(:last-child)::after {
-      top: calc(#{$circulo} + 0.25rem);
-      left: calc(#{$circulo} / 2 - 1px);
-      width: 2px;
-      height: 1.5rem;
-    }
+  .circulo {
+    font-size: 1rem;
+  }
 
-    &:not(:last-child)::before {
-      top: calc(#{$circulo} + 1.15rem);
-      left: calc(#{$circulo} / 2 - 0.3rem);
-      transform: rotate(135deg);
-    }
+  .rotulo {
+    font-size: 0.6875rem;
+    line-height: 1.25;
   }
 }

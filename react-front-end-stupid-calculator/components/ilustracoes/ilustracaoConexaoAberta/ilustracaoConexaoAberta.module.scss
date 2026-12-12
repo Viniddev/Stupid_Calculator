@@ -1,0 +1,73 @@
+.ilustracao {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 320 / 120;
+}
+
+.peca {
+  fill: var(--superficie);
+  stroke: var(--borda);
+  stroke-width: 2;
+}
+
+.canal {
+  fill: none;
+  stroke: var(--sucesso);
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+
+.texto {
+  fill: var(--texto);
+  font-size: 12px;
+}
+
+.legenda {
+  fill: var(--texto-suave);
+  font-size: 11px;
+}
+
+.mensagem {
+  transform-box: fill-box;
+  transform: translateX(-120px);
+
+  rect {
+    fill: var(--fundo);
+    stroke: var(--sucesso);
+    stroke-width: 2;
+  }
+
+  path {
+    fill: none;
+    stroke: var(--sucesso);
+    stroke-width: 2;
+    stroke-linejoin: round;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .mensagem {
+    animation: chegar 3s ease-in-out infinite;
+  }
+}
+
+@keyframes chegar {
+  from {
+    transform: translateX(0);
+    opacity: 0;
+  }
+
+  15% {
+    opacity: 1;
+  }
+
+  85% {
+    opacity: 1;
+  }
+
+  to {
+    transform: translateX(-170px);
+    opacity: 0;
+  }
+}

@@ -2,6 +2,9 @@ import FormularioDeCalculo from "@/components/formularioDeCalculo/formularioDeCa
 import LinhaDoTempoDoCalculo from "@/components/linhaDoTempoDoCalculo/linhaDoTempoDoCalculo";
 import { TEXTOS } from "@/constants/calculo";
 import estilos from "./page.module.scss";
+import Footer from "@/components/footer/footerPagina";
+import SecaoComoFunciona from "@/components/secaoComoFunciona/secaoComoFunciona";
+import SetaDeRolagem from "@/components/setaDeRolagem/setaDeRolagem";
 
 export default function Home() {
   return (
@@ -11,6 +14,9 @@ export default function Home() {
         <LinhaDoTempoDoCalculo />
       </div>
       <FormularioDeCalculo />
+      <SetaDeRolagem />
+      <SecaoComoFunciona />
+      <Footer />
     </main>
   );
 }

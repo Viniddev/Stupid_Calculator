@@ -6,7 +6,13 @@
   max-width: 60rem;
   min-height: 100vh;
   margin: 0 auto;
-  padding: 12vh 1.5rem 2.5rem;
+  padding: 18vh 1.5rem 2.5rem;
+}
+
+@media (max-width: 40rem) {
+  .pagina {
+    padding: 1.5rem 1rem 2.5rem;
+  }
 }
 
 .topo {

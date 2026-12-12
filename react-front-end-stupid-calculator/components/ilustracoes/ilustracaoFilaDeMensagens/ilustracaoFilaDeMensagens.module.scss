@@ -1,0 +1,103 @@
+.ilustracao {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 320 / 120;
+}
+
+.fila {
+  fill: var(--superficie);
+  stroke: var(--borda);
+  stroke-width: 2;
+}
+
+.processador {
+  fill: var(--superficie);
+  stroke: var(--destaque);
+  stroke-width: 2;
+}
+
+.seta {
+  fill: none;
+  stroke: var(--borda);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.envelope {
+  transform-box: fill-box;
+
+  rect {
+    fill: var(--fundo);
+    stroke: var(--destaque);
+    stroke-width: 2;
+  }
+
+  path {
+    fill: none;
+    stroke: var(--destaque);
+    stroke-width: 2;
+    stroke-linejoin: round;
+  }
+}
+
+.primeiro {
+  transform: translateX(140px);
+}
+
+.segundo {
+  transform: translateX(75px);
+}
+
+.terceiro {
+  transform: translateX(10px);
+}
+
+.texto,
+.legenda {
+  fill: var(--texto);
+  font-size: 12px;
+}
+
+.legenda {
+  fill: var(--texto-suave);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .envelope {
+    animation: avancar 4.5s linear infinite;
+  }
+
+  .primeiro {
+    animation-delay: -3s;
+  }
+
+  .segundo {
+    animation-delay: -1.5s;
+  }
+
+  .terceiro {
+    animation-delay: 0s;
+  }
+}
+
+@keyframes avancar {
+  from {
+    transform: translateX(0);
+    opacity: 0;
+  }
+
+  10% {
+    opacity: 1;
+  }
+
+  85% {
+    opacity: 1;
+  }
+
+  to {
+    transform: translateX(150px);
+    opacity: 0;
+  }
+}

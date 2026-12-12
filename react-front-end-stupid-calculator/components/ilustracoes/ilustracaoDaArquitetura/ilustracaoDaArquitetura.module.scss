@@ -1,0 +1,58 @@
+.diagrama {
+  width: 100%;
+}
+
+.diagrama .svg {
+  display: block;
+  width: 100%;
+  max-width: 22rem;
+  height: auto;
+  margin-inline: auto;
+  aspect-ratio: 340 / 360;
+}
+
+.peca {
+  fill: var(--superficie);
+  stroke: var(--destaque);
+  stroke-width: 2;
+}
+
+.texto {
+  fill: var(--texto);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.rotulo {
+  fill: var(--texto-suave);
+  font-size: 13px;
+}
+
+.seta,
+.conexao {
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.seta {
+  stroke: var(--sucesso);
+}
+
+.conexao {
+  stroke: var(--destaque);
+  stroke-dasharray: 5 4;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .seta {
+    animation: piscar 2.4s ease-in-out infinite;
+  }
+}
+
+@keyframes piscar {
+  50% {
+    opacity: 0.4;
+  }
+}

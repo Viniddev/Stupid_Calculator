@@ -1,0 +1,62 @@
+.secao {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  margin-top: 22vh;
+  scroll-margin-top: 2rem;
+}
+
+.cabecalho,
+.cabecalhoDoTopico {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  text-align: center;
+}
+
+.titulo {
+  margin: 0;
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+}
+
+.tituloDoTopico {
+  margin: 0;
+  font-size: 1.75rem;
+}
+
+.descricao {
+  margin: 0;
+  color: var(--texto-suave);
+}
+
+.topico {
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+}
+
+.topico + .topico {
+  margin-top: 5rem;
+}
+
+.fecho {
+  max-width: 40rem;
+  margin: 5rem auto 0;
+  color: var(--texto-suave);
+  font-size: 1.125rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .topico {
+    animation: surgir 0.6s ease-out;
+  }
+}
+
+@keyframes surgir {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+}
